@@ -17,6 +17,7 @@ modules:
         - fuse
         - fuse-libs
         - distrobox
+
     remove:
       packages:
         - fedora-flathub-remote
@@ -30,10 +31,20 @@ modules:
       disabled:
         - NetworkManager-wait-online.service
 
+  - type: dnf
+    install:
+      packages:
+        - btrfsmaintenance
+
+  - type: systemd
+    system:
+      enabled:
+        btrfsmaintenance-refresh.path
+
   - type: os-release
     properties:
       NAME: PuskasOS
-      PRETTY_NAME: PuskasOS
+      PRETTY_NAME: PuskásOS
       VERSION: "1.0"
       HOME_URL: "https://puskasos.014321.xyz"
       #      ID: fedora
