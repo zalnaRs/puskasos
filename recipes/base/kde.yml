@@ -8,8 +8,8 @@ alt-tags:
   - kde
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: quay.io/fedora/fedora-kinoite
 #base-image: quay.io/fedora/fedora-kinoite
+base-image: ghcr.io/blue-build/base-images/fedora-kinoite
 image-version: 45 # latest is also supported if you want new updates ASAP
 
 modules:
