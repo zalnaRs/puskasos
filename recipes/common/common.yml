@@ -17,6 +17,7 @@ modules:
         - fuse
         - fuse-libs
         - distrobox
+
     remove:
       packages:
         - fedora-flathub-remote
@@ -29,6 +30,16 @@ modules:
         # - virtualization-setup.service
       disabled:
         - NetworkManager-wait-online.service
+
+  - type: dnf
+    install:
+      packages:
+        - btrfsmaintenance
+
+  - type: systemd
+    system:
+      enabled:
+        btrfsmaintenance-refresh.path
 
   - type: os-release
     properties:
