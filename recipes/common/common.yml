@@ -39,7 +39,7 @@ modules:
   - type: systemd
     system:
       enabled:
-        btrfsmaintenance-refresh.path
+        - btrfsmaintenance-refresh.path
 
   - type: os-release
     properties:
